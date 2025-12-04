@@ -1,0 +1,4 @@
+name: LeagueUHC
+version: '1.0-SNAPSHOT'
+main: fr.leagueuhc.uhc.UHC
+api-version: '1.18'
