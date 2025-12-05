@@ -1,4 +1,37 @@
-name: LeagueUHC
-version: '1.0-SNAPSHOT'
-main: fr.leagueuhc.uhc.UHC
-api-version: '1.18'
+ name: '${project.name}'
+version: '${project.version}'
+main: '${project.groupId}'.'${project.artifactId}'
+api-version: 1.8
+load: STARTUP
+authors: [KIZA, Manawan]
+description: ${project.description}
+website: '${project.url}'
+
+commands:
+  uhc:
+    description: Commande principal du LeagueUHC
+    usage: /<command> [args]
+    aliases: [leagueuhc, luhc]
+    permission: leagueuhc.command
+    permission-message: You don't have permission to use this command!
+
+permissions:
+  leagueuhc.*:
+    description: All LeagueUHC permissions
+    default: op
+    children:
+      leagueuhc.command: true
+      leagueuhc.admin: true
+      host.admin: true
+
+  leagueuhc.command:
+    description: Basic command access
+    default: true
+
+  leagueuhc.admin:
+    description: Admin commands
+    default: op
+
+  host.admin:
+    description: Host permissions
+    default: false

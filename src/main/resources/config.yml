@@ -1,0 +1,116 @@
+# ╔══════════════════════════════════════════════════════════╗
+# ║              LeagueUHC - Configuration                   ║
+# ║                    Version 2.0                           ║
+# ╚══════════════════════════════════════════════════════════╝
+
+# Paramètres de jeu
+game:
+  # Nom du monde UHC
+  world-name: "uhc-world"
+
+  # Taille de la bordure initiale (en blocs)
+  border-size: 2000
+
+  # Joueurs maximum par partie
+  max-players: 32
+
+  # Temps de countdown avant le début (en secondes)
+  countdown: 10
+
+  # Distance minimale entre les joueurs au spawn (en blocs)
+  min-spawn-distance: 10.0
+
+  # Activation automatique du PvP (en secondes après le début)
+  pvp-activation-delay: 20
+
+  # Final heal (en minutes)
+  final-heal:
+    enabled: true
+    times: [10, 20]
+
+# Effets de potion par défaut
+effects:
+  force:
+    enabled: true
+    percentage: 20
+  resistance:
+    enabled: true
+    percentage: 20
+  speed:
+    enabled: true
+    percentage: 20
+
+# Scénarios activés par défaut
+scenarios:
+  cutclean: false
+  grab-ore: false
+  no-lava: false
+  boost-xp: false
+  boost-pomme: false
+  boost-silex: false
+  boost-plume: false
+  boost-diamant: false
+  boost-or: false
+  boost-cave: false
+  outil: false
+  arbre: false
+  final-health: true
+
+# Kit de départ
+start-kit:
+  enabled: false
+  # Items seront sauvegardés via /uhc inv
+
+# Performance et optimisation
+performance:
+  # Thread pool size (0 = auto-detect cores)
+  thread-pool-size: 0
+
+  # Tick rate pour les updates du jeu (en ticks)
+  game-update-rate: 1
+
+  # Tick rate pour les effets (en ticks)
+  effects-update-rate: 100
+
+  # Tick rate pour le scoreboard (en ticks)
+  scoreboard-update-rate: 2
+
+  # Tick rate pour la tablist (en ticks)
+  tablist-update-rate: 20
+
+# Pré-génération du monde
+pregen:
+  # Radius en chunks (150 = 2400 blocs)
+  radius: 150
+
+  # Zone plate au centre (en blocs)
+  flat-zone-radius: 50
+
+  # Générer des arbres dans la zone plate
+  generate-trees: true
+
+  # Densité des arbres (2-5 par chunk)
+  trees-per-chunk: 3
+
+# Messages et UI
+ui:
+  prefix: "&6[&eLeagueUHC&6]&r"
+
+  scoreboard:
+    enabled: true
+    title: "&6&lLeague&e&lUHC"
+
+  tablist:
+    enabled: true
+    header: "&6&l✦ League UHC ✦\n"
+    footer: "\n&eJoueurs : &f{players}"
+
+  actionbar:
+    enabled: true
+
+# Debug et logs
+debug:
+  enabled: false
+  verbose: false
+  log-database-queries: false
+  log-state-changes: true

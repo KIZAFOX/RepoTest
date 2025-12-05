@@ -1,0 +1,186 @@
+# ╔══════════════════════════════════════════════════════════╗
+# ║            LeagueUHC - Messages Configuration            ║
+# ║                    Version 2.0                           ║
+# ╚══════════════════════════════════════════════════════════╝
+
+# Variables disponibles:
+# {player} - Nom du joueur
+# {players} - Nombre de joueurs
+# {max_players} - Nombre maximum de joueurs
+# {countdown} - Temps restant
+# {time} - Temps formaté
+# {winner} - Nom du gagnant
+# {champion} - Nom du champion
+
+prefix: "&6[&eLeagueUHC&6]&r"
+
+# Messages de connexion/déconnexion
+connection:
+  join: "&8[&a+&8] &e{player}"
+  quit: "&8[&c-&8] &e{player}"
+
+# Messages de jeu
+game:
+  starting:
+    title: "&6&l✦ LEAGUE UHC ✦"
+    subtitle: "&eLa partie commence !"
+    countdown: "&e⏱ Démarrage dans &c{countdown}&e secondes"
+    countdown-final: "&c&l{countdown}..."
+
+  started:
+    broadcast: |
+      &6&l═══════════════════════════════
+      &e&l   LA PARTIE COMMENCE !
+      &6&l═══════════════════════════════
+    teleporting: "&a✔ Téléportation en cours... &7({current}/{total})"
+    teleported: "&a✔ Vous avez été téléporté aléatoirement !"
+    champion-info: "&d✨ Vous aurez votre champion dans 10 secondes !"
+    pvp-info: "&c⚔ Le PvP sera activé dans 20 secondes !"
+
+  pvp:
+    enabled: "&c⚔ PvP ACTIVÉ !"
+    disabled: "&7Le PvP est désactivé"
+
+  ending:
+    title: "&6&l═══════════════════════════════"
+    subtitle: "&e&l   FIN DE LA PARTIE !"
+    winner: "&6&l⭐ VAINQUEUR: &e&l{winner}"
+    congratulations: "&a&lFélicitations !"
+    duration: "&e⏱ Durée: &f&l{time}"
+    no-winner: "&cAucun gagnant ! Égalité ou abandon."
+    leaderboard-title: "&e&lCLASSEMENT FINAL:"
+    leaderboard-entry: "  {status} &7{player} &8- &e{score} points"
+    redirect: "&aRedirection vers le hub..."
+
+  death:
+    player: "&c☠ &e{player} &7est mort !"
+    killed-by: "&c☠ &e{player} &7a été tué par &e{killer}"
+    spectator: "&7&oTu es maintenant en mode spectateur."
+
+  spectator:
+    already-started: "&7&oLa partie a déjà commencé..."
+    starting: "&7&oLa partie est en cours de lancement..."
+
+# Messages des champions
+champions:
+  assigned: "&a✔ Champion assigné : &e{champion}"
+  assignment-title: "&6══════════════════════════════"
+  assignment-champion: "&a✔ Votre champion: &e{champion}"
+  no-champion: "&c⚠ Aucun champion disponible pour vous !"
+  no-champion-warning: "&7Vous jouerez sans champion."
+  assignment-count: "&aChampions assignés: {assigned}/{total}"
+  unassigned-warning: "&c({unassigned} joueur(s) sans champion)"
+
+  ability:
+    cooldown: "&c⏳ {ability} disponible dans {time}s."
+
+# Messages de configuration
+setup:
+  title: |
+    &6══════════════════════════════
+      &e⚙ Menu Configuration ⚙
+    &6══════════════════════════════
+  value-changed: "&a✔ Valeur modifiée: &e{value}"
+  value-set: "&a✔ Valeur définie à: &e{value}"
+  out-of-bounds: "&c✘ Valeur hors limites ! ({min}-{max})"
+
+  inventory:
+    edit-mode: |
+      
+      &a✔ Mode édition activé !
+      &e➜ {mode}
+      &6⚠ Ce kit sera donné à TOUS les joueurs
+      &7Refais &f/uhc inv &7pour sauvegarder
+
+    saved: |
+      
+      &a✔ Kit universel sauvegardé !
+      &6➜ Tous les joueurs recevront ce kit
+      &7Items et armures enregistrés avec leurs slots
+
+    no-kit: |
+      
+      &c✘ Aucun kit universel n'a été créé !
+      &7Utilise &f/uhc inv &7pour en créer un
+  
+
+  scenarios:
+    enabled: "&a✔ Scénario activé: &e{scenario}"
+    disabled: "&c✘ Scénario désactivé: &e{scenario}"
+    percentage-changed: "&a✔ {scenario} défini à &e{percentage}%"
+    no-scenarios: "&c✘ Aucun scénarios n'a été ajouté !"
+
+  effects:
+    changed: "&a✔ {effect} défini à &e{percentage}%"
+    reset: "&a✔ Tous les effets ont été réinitialisés !"
+
+# Messages de prégénération
+pregen:
+  start: "&a✔ Lancement de la pré-génération {size}x{size}..."
+  progress: "&eChunks: &f{current}&7/&f{total} &8(&e{percent}%&8)"
+  completed: "&a✔ Pré-génération terminée !"
+  map-ready: "&eMap de {size}x{size} prête !"
+  cancelled: "&c✘ Pré-génération annulée !"
+  paused: "&e⏸ Pré-génération mise en pause !"
+  resumed: "&a▶ Pré-génération reprise !"
+  already-running: "&c✘ Une prégen est déjà en cours !"
+  not-running: "&c✘ Aucune prégen en cours !"
+  world-deleted: "&a✔ Suppression de l'ancien monde..."
+  world-created: "&a✔ Création du monde uhc-world..."
+  world-not-exists: "&c✘ Le monde UHC n'existe pas !"
+  teleported-check: "&a✔ Téléporté dans uhc-world."
+  teleported-spawn: "&a✔ Retour au lobby."
+  map-required: |
+    &c▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+    &c⚠ &lMAP NON GÉNÉRÉE &c⚠
+    
+    &e  Utilisez: &f/uhc pregen <taille>
+    &7  Exemple: &f/uhc pregen 1000
+    &c▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+
+# Messages de statistiques
+stats:
+  title: "&6═══ &eStatistiques de {player} &6═══"
+  wins: "&eVictoires: &f{wins}"
+  kills: "&eÉliminations: &f{kills}"
+  deaths: "&eMorts: &f{deaths}"
+  kd: "&eK/D Ratio: &f{kd}"
+  games-played: "&eParties jouées: &f{games}"
+  playtime: "&eTemps de jeu: &f{time}"
+  loading: "&e⏳ Chargement des statistiques..."
+  error: "&c✘ Erreur lors du chargement des statistiques"
+
+# Messages d'erreur
+errors:
+  no-permission: "&c✘ Vous n'avez pas la permission !"
+  player-only: "&c✘ Cette commande est réservée aux joueurs !"
+  player-not-found: "&c✘ Le joueur n'existe pas."
+  game-already-started: "&c✘ La partie est déjà en cours !"
+  game-not-started: "&c✘ Aucune partie en cours !"
+  invalid-number: "&c✘ Nombre invalide !"
+  database-error: "&c✘ Erreur de base de données !"
+  unknown-error: "&c✘ Une erreur est survenue !"
+
+# Messages de commande
+commands:
+  help:
+    header: |
+      &6══════════════════════════════
+        &e⚔ &lLeagueUHC &e⚔
+      &6══════════════════════════════
+    config-section: "&6┃ &eConfiguration:"
+    management-section: "&6┃ &eGestion:"
+    usage: "&6┣ &f{usage} &7- {description}"
+    footer: "&6┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+
+  usage:
+    setup: "/uhc setup"
+    pregen: "/uhc pregen <start|stop|pause|resume|check|spawn>"
+    inventory: "/uhc inv/inventory"
+    scenarios: "/uhc scenarios"
+    rules: "/uhc rules"
+    start: "/uhc start"
+    stop: "/uhc stop"
+    stats: "/uhc stats [joueur]"
+    op: "/uhc op [joueur]"
+    host: "/uhc host [joueur]"

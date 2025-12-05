@@ -1,4 +1,4 @@
-package fr.leagueuhc.uhc.champions;
+package fr.leagueuhc.uhc.api.champions;
 
 public class ChampionRegistry {
 }

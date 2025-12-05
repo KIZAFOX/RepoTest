@@ -1,4 +1,7 @@
 package fr.leagueuhc.uhc.exception;
 
-public class StateException {
+public class StateException extends RuntimeException {
+    public StateException(String message) {
+        super(message);
+    }
 }

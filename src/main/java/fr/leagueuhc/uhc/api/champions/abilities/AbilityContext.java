@@ -1,4 +1,4 @@
-package fr.leagueuhc.uhc.champions.abilities;
+package fr.leagueuhc.uhc.api.champions.abilities;
 
 public class AbilityContext {
 }
