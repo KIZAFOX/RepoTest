@@ -1,4 +1,4 @@
-package fr.kiza.leagueuhc.util;
+package fr.leagueuhc.uhc.util;
 
 import org.bukkit.Bukkit;
 
