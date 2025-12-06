@@ -46,10 +46,10 @@ public final class LeagueUHC extends JavaPlugin {
         instance = this;
         startupTime = System.currentTimeMillis();
 
-        getLogger().info("╔══════════════════════════════════════════════════════════╗");
-        getLogger().info("║              LeagueUHC v2.0 - Loading                    ║");
-        getLogger().info("║           Architecture professionnelle                   ║");
-        getLogger().info("╚══════════════════════════════════════════════════════════╝");
+        getLogger().info("╔════════════════════════════════════════════════════════════╗");
+        getLogger().info("║              LeagueUHC v1.0.0 - Loading                    ║");
+        getLogger().info("║             Architecture professionnelle                   ║");
+        getLogger().info("╚════════════════════════════════════════════════════════════╝");
     }
 
     @Override
